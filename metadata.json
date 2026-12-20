@@ -1,0 +1,6 @@
+{
+  "name": "Jhon's Wok - China Express",
+  "description": "Menú digital interactivo, pedidos por WhatsApp, ubicación y contacto de Jhon's Wok China Express en Ciudad Obregón, México.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
