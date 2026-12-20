@@ -1,21 +1,448 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jhon's Wok — China Express</title>
-    <meta name="description" content="Menú digital interactivo, pedidos por WhatsApp, ubicación y contacto de Jhon's Wok China Express en Ciudad Obregón, México." />
-    <meta property="og:title" content="Jhon's Wok — China Express" />
-    <meta property="og:description" content="Menú digital interactivo, pedidos por WhatsApp, ubicación y contacto de Jhon's Wok China Express en Ciudad Obregón, México." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Lobster+Two:ital,wght@0,700;1,700&family=Patua+One&display=swap" rel="stylesheet" />
-  </head>
-  <body class="bg-brand-red text-crisp-white antialiased selection:bg-lantern-gold selection:text-ink-black">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú — Jhon&#39;s Wok China Express</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abba1b3c0e6bbcdb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-red': '#E21B22',
+        'brand-red-dark': '#C8141B',
+        'lantern-gold': '#FBBF24',
+        'signboard-gold': '#D4AF37',
+        'ink-black': '#0D0D0D',
+        'crisp-white': '#FFFFFF',
+        'light-primary': '#C00014',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#C8141B',
+        'light-on-surface': '#FFFFFF',
+        'light-surface-container': '#141414',
+        'light-on-surface-container': '#FFFFFF',
+        'light-surface-card': '#FFFDF9',
+        'light-on-surface-card': '#1C1B1B',
+        'light-outline': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Patua One"', 'sans-serif'],
+        'script': ['"Lobster Two"', 'sans-serif'],
+        'price': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '400' }],
+        'display-md': ['40px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg': ['34px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'script-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'script-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'price-lg': ['48px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'price-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['26px', { lineHeight: '30px', letterSpacing: '0.5px', fontWeight: '800' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.75px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Patua+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .menu-plaque-clip {
+      clip-path: polygon(
+        14px 0%, calc(100% - 14px) 0%,
+        100% 14px, 100% calc(100% - 14px),
+        calc(100% - 14px) 100%, 14px 100%,
+        0% calc(100% - 14px), 0% 14px
+      );
+    }
+  </style>
+</head>
+<body class="bg-brand-red text-crisp-white antialiased selection:bg-lantern-gold selection:text-ink-black">
+  <div class="relative min-h-screen w-full overflow-x-hidden bg-brand-red">
 
+    <!-- Seigaiha (Chinese Scalloped Wave) SVG Background Pattern -->
+    <svg class="pointer-events-none fixed inset-0 h-full w-full opacity-35" aria-hidden="true">
+      <defs>
+        <pattern id="seigaiha-waves" width="80" height="40" patternUnits="userSpaceOnUse">
+          <circle cx="40" cy="40" r="36" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="40" cy="40" r="28" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="40" cy="40" r="20" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="40" cy="40" r="12" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="0" cy="20" r="36" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="0" cy="20" r="28" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="0" cy="20" r="20" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="0" cy="20" r="12" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="80" cy="20" r="36" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="80" cy="20" r="28" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="80" cy="20" r="20" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+          <circle cx="80" cy="20" r="12" fill="none" stroke="#93000C" stroke-width="1.5"></circle>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#seigaiha-waves)"></rect>
+    </svg>
+
+    <!-- Corner Chinese Fretwork Ornaments -->
+    <svg class="pointer-events-none absolute top-gutter-md left-gutter-md w-12 h-12 text-crisp-white z-10" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+      <path d="M4 4h48v16H20v24H4V4zm16 16h16v16H20V20zm-8 24h24v16H12V44z"></path>
+    </svg>
+    <svg class="pointer-events-none absolute top-gutter-md right-gutter-md w-12 h-12 text-crisp-white z-10 -scale-x-100" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+      <path d="M4 4h48v16H20v24H4V4zm16 16h16v16H20V20zm-8 24h24v16H12V44z"></path>
+    </svg>
+    <svg class="pointer-events-none absolute bottom-gutter-md left-gutter-md w-12 h-12 text-crisp-white z-10 -scale-y-100" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+      <path d="M4 4h48v16H20v24H4V4zm16 16h16v16H20V20zm-8 24h24v16H12V44z"></path>
+    </svg>
+    <svg class="pointer-events-none absolute bottom-gutter-md right-gutter-md w-12 h-12 text-crisp-white z-10 -scale-x-100 -scale-y-100" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+      <path d="M4 4h48v16H20v24H4V4zm16 16h16v16H20V20zm-8 24h24v16H12V44z"></path>
+    </svg>
+
+    <!-- Main Menu Board Container -->
+    <div class="relative z-10 mx-auto max-w-7xl px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- TOP HEADER: Dish Photography, Hanging Lanterns & Pagoda MENU Signboard -->
+      <header class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-md pt-gutter-sm">
+
+        <!-- Left Dish & Small Lanterns -->
+        <div class="hidden md:flex md:col-span-4 items-center justify-around gap-gutter-sm">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWjXZ2XH1NaHobjEVbK_hni-n4RMN9Rpg0xRF5ctQKpZZYoBgDpQkLaxwlQjat1uIGUvZmzmMq9KYcmyq1m1TvDQlqw7BsfUqbW2zo1Y4K9utmUXs5NGweOtr42s8WdYGROx8vdC2GQz_l5qvVyK9HBx2i6l_nL1Td3c3sdT33lTclwz2frWFz2X1COfgBlEXe1B5NeF9Qk8AGysa9Hm21cU37YeNFI90B9x690j-Qc46haIdLGPE8XxgzoNRRCxqFsQ" alt="Plato de arroz frito con res con brócoli y pollo a la naranja" class="w-36 h-36 lg:w-44 lg:h-44 rounded-full object-cover border-4 border-signboard-gold shadow-xl" data-stitch-original-src="bd45d2ceb10a41fd===../../images/dish_beef_broccoli_rice.jpg">
+          </div>
+          <!-- Hanging Gold Lantern -->
+          <svg class="w-10 h-20 shrink-0" viewBox="0 0 48 96" aria-hidden="true">
+            <line x1="24" y1="0" x2="24" y2="18" stroke="#0D0D0D" stroke-width="2"></line>
+            <rect x="16" y="18" width="16" height="6" rx="2" fill="#0D0D0D"></rect>
+            <rect x="8" y="24" width="32" height="44" rx="14" fill="#FBBF24"></rect>
+            <circle cx="24" cy="46" r="4" fill="#C00014"></circle>
+            <rect x="16" y="68" width="16" height="6" rx="2" fill="#0D0D0D"></rect>
+            <line x1="24" y1="74" x2="24" y2="92" stroke="#FBBF24" stroke-width="3"></line>
+          </svg>
+        </div>
+
+        <!-- Center Pagoda Gate + Black & Gold MENU Signboard -->
+        <div class="md:col-span-4 flex flex-col items-center">
+          <!-- Torii / Pagoda Silhouette -->
+          <svg class="w-24 h-12 text-ink-black -mb-1" viewBox="0 0 120 60" fill="currentColor" aria-hidden="true">
+            <path d="M10 12 Q60 22 110 12 L106 18 Q60 27 14 18 Z"></path>
+            <rect x="20" y="24" width="80" height="5"></rect>
+            <rect x="34" y="18" width="7" height="42"></rect>
+            <rect x="79" y="18" width="7" height="42"></rect>
+            <rect x="57" y="19" width="6" height="8"></rect>
+          </svg>
+
+          <!-- Signboard Plaque -->
+          <div class="bg-signboard-gold p-gutter-xs menu-plaque-clip shadow-lg">
+            <div class="bg-ink-black px-gutter-xl py-gutter-sm menu-plaque-clip border border-signboard-gold">
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-crisp-white uppercase tracking-widest text-center">MENU</h1>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Dish & Large Hanging Lantern -->
+        <div class="hidden md:flex md:col-span-4 items-center justify-around gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJi_RIrDKKfY93La6Q6IXBz0xQyiCjR9emO3pAJrXG_KOIEPq_byMgTvd727kCsSzc_mAAnUW95SmCXzxuYFJPm432tK3TIys4eosFtnZ3B7jwkmmB_ZPdCKhI-vCvrkdl64YIIETjnh5nmVp2bwyBoJH1caOTTU5q-EA9It2L5tDGtpxDStM_tsnH55P9n8RXHM2zzowacNNv7HBkHeHBC1a9obOU-4z_oYq1nvAdpPQ2EomKv6xBwVVIl0Hv" alt="Pollo a la naranja glaseado con rodajas de limón" class="w-36 h-36 lg:w-44 lg:h-44 rounded-full object-cover border-4 border-signboard-gold shadow-xl" data-stitch-original-src="cb9a1de74d7352fb===../../images/dish_orange_chicken.jpg">
+          <!-- Large Hanging Gold Lantern -->
+          <svg class="w-14 h-28 shrink-0" viewBox="0 0 56 112" aria-hidden="true">
+            <line x1="28" y1="0" x2="28" y2="16" stroke="#0D0D0D" stroke-width="2.5"></line>
+            <rect x="18" y="16" width="20" height="7" rx="2" fill="#0D0D0D"></rect>
+            <ellipse cx="28" cy="52" rx="22" ry="30" fill="#FBBF24"></ellipse>
+            <ellipse cx="28" cy="52" rx="12" ry="30" fill="none" stroke="#D4AF37" stroke-width="1.5"></ellipse>
+            <rect x="18" y="81" width="20" height="7" rx="2" fill="#0D0D0D"></rect>
+            <line x1="28" y1="88" x2="28" y2="108" stroke="#FBBF24" stroke-width="4"></line>
+          </svg>
+        </div>
+      </header>
+
+      <!-- Quick Category Filter Bar -->
+      <nav aria-label="Categorías del menú" class="flex flex-wrap items-center justify-center gap-gutter-sm">
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-filter="all" class="filter-btn inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-ink-black text-crisp-white border border-signboard-gold font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-lantern-gold">
+          <span data-design-text-token="label-md">Todo el Menú</span>
+        </button>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-filter="combos" class="filter-btn inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-brand-red-dark text-crisp-white border border-crisp-white/60 font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-ink-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-lantern-gold">
+          <span data-design-text-token="label-md">Combos Wok</span>
+        </button>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-filter="platillos" class="filter-btn inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-brand-red-dark text-crisp-white border border-crisp-white/60 font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-ink-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-lantern-gold">
+          <span data-design-text-token="label-md">Platillos y Bases</span>
+        </button>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-filter="familiar" class="filter-btn inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-full bg-brand-red-dark text-crisp-white border border-crisp-white/60 font-label text-label-md uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-ink-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-lantern-gold">
+          <span data-design-text-token="label-md">Familiar y Litros</span>
+        </button>
+        <a href="../jhons-wok-contacto/JhonsWokContacto.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-lantern-gold text-ink-black font-label text-label-md uppercase tracking-wider transition-transform duration-state-change ease-state-change hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-crisp-white">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-md">Ubicación y Contacto</span>
+        </a>
+      </nav>
+
+      <!-- MAIN MENU BOARD -->
+      <main class="border-t border-b border-crisp-white">
+
+        <!-- 5-COLUMN PRIMARY GRID -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 border-b border-crisp-white">
+
+          <!-- COLUMN 1: Wok Individual & Wok Individual Especial -->
+          <div data-category="combos" class="menu-section flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-crisp-white">
+            <!-- Wok Individual -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md border-b border-crisp-white flex flex-col justify-between gap-gutter-sm flex-1">
+              <header class="flex items-baseline gap-gutter-sm flex-wrap">
+                <span data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok</span>
+                <span data-design-text-token="script-lg" class="font-script italic text-script-lg-mobile md:text-script-lg text-crisp-white">Individual</span>
+              </header>
+              <div>
+                <p data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">1 BASE + 1 PLATILLO</p>
+              </div>
+              <footer class="flex justify-end">
+                <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$120</span>
+              </footer>
+            </article>
+
+            <!-- Wok Individual Especial -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md flex flex-col justify-between gap-gutter-sm flex-1">
+              <header class="flex items-baseline gap-gutter-sm flex-wrap">
+                <span data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok</span>
+                <div class="flex flex-col leading-none">
+                  <span data-design-text-token="script-md" class="font-script italic text-script-md text-crisp-white">Individual</span>
+                  <span data-design-text-token="script-md" class="font-script italic text-script-md text-crisp-white">Especial</span>
+                </div>
+              </header>
+              <div>
+                <p data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">1 BASES + 2 PLATILLOS</p>
+              </div>
+              <footer class="flex justify-end">
+                <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$160</span>
+              </footer>
+            </article>
+          </div>
+
+          <!-- COLUMN 2: Wok 1 -->
+          <article data-category="combos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-section p-gutter-md border-b lg:border-b-0 lg:border-r border-crisp-white flex flex-col justify-between gap-gutter-sm">
+            <header>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok 1</h2>
+            </header>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">ARROZ</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">CHOW MEIN</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">RES C/ BRÓCOLI</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">COMBINACIÓN CHINA</span></li>
+            </ul>
+            <footer class="flex justify-end pt-gutter-md">
+              <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$205</span>
+            </footer>
+          </article>
+
+          <!-- COLUMN 3: Wok 2 -->
+          <article data-category="combos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-section p-gutter-md border-b lg:border-b-0 lg:border-r border-crisp-white flex flex-col justify-between gap-gutter-sm">
+            <header>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok 2</h2>
+            </header>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">ARROZ</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">CHOP SUEY</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">RES C/BRÓCOLI</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO A LA NARANJA</span></li>
+            </ul>
+            <footer class="flex justify-end pt-gutter-md">
+              <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$210</span>
+            </footer>
+          </article>
+
+          <!-- COLUMN 4: Wok 3 -->
+          <article data-category="combos" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-section p-gutter-md border-b lg:border-b-0 lg:border-r border-crisp-white flex flex-col justify-between gap-gutter-sm">
+            <header>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok 3</h2>
+            </header>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">ARROZ</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">CHOW MEIN</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO A LA NARANJA</span></li>
+              <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO BORRACHO</span></li>
+            </ul>
+            <footer class="flex justify-end pt-gutter-md">
+              <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$215</span>
+            </footer>
+          </article>
+
+          <!-- COLUMN 5: Platillos & Bases -->
+          <div data-category="platillos" class="menu-section md:col-span-2 lg:col-span-1 flex flex-col justify-between">
+            <!-- Platillos -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md border-b border-crisp-white flex flex-col justify-between gap-gutter-xs">
+              <header>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink-black">Platillos</h2>
+              </header>
+              <ul class="flex flex-col">
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO A LA NARANJA</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO ENCHILADO</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">RES C/BRÓCOLI</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">COMBINACIÓN CHINA</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO BORRACHO</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO CON HONGO</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">POLLO ALMENDRADO</span></li>
+              </ul>
+              <footer class="flex justify-end">
+                <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$115</span>
+              </footer>
+            </article>
+
+            <!-- Bases -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-md flex flex-col justify-between gap-gutter-xs">
+              <header>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-ink-black">Bases</h2>
+              </header>
+              <ul class="flex flex-col">
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">ARROZ</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">CHOP SUEY</span></li>
+                <li><span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">CHOW MEIN</span></li>
+              </ul>
+              <footer class="flex justify-end">
+                <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$75</span>
+              </footer>
+            </article>
+          </div>
+
+        </section>
+
+        <!-- HORIZONTAL BAND 1: Wok Familiar -->
+        <section data-category="familiar" class="menu-section px-gutter-md py-gutter-sm border-b border-crisp-white flex flex-wrap items-center justify-center gap-gutter-md">
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-ink-black">Wok</span>
+            <span data-design-text-token="script-lg" class="font-script italic text-script-lg-mobile md:text-script-lg text-crisp-white">Familiar</span>
+          </div>
+          <p data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase text-center">
+            2 BASES + 2 PLATILLOS + ROLLITO (DOS PLATOS).
+          </p>
+          <span data-design-text-token="price-lg" class="font-price text-price-lg-mobile md:text-price-lg text-crisp-white tabular-nums">$390</span>
+        </section>
+
+        <!-- HORIZONTAL BAND 2: Litros -->
+        <section data-category="familiar" class="menu-section px-gutter-md py-gutter-sm flex flex-wrap items-baseline justify-center gap-x-gutter-lg gap-y-gutter-xs">
+          <span data-design-text-token="script-lg" class="font-script italic text-script-lg-mobile md:text-script-lg text-crisp-white">Litros</span>
+          <div class="flex flex-wrap items-baseline justify-center gap-x-gutter-md gap-y-gutter-xs">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">
+              POLLO <span class="text-crisp-white font-extrabold tabular-nums">$240</span>
+            </span>
+            <span class="text-ink-black font-title text-title-lg" aria-hidden="true">•</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">
+              ARROZ <span class="text-crisp-white font-extrabold tabular-nums">$140</span>
+            </span>
+            <span class="text-ink-black font-title text-title-lg" aria-hidden="true">•</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">
+              CHOW MEIN / CHOP SUEY <span class="text-crisp-white font-extrabold tabular-nums">$180</span>
+            </span>
+            <span class="text-ink-black font-title text-title-lg" aria-hidden="true">•</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-ink-black uppercase">
+              RES C/BRÓCOLI - COMBINACIÓN CHINA <span class="text-crisp-white font-extrabold tabular-nums">$180</span>
+            </span>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- FOOTER BRAND SHOWCASE: Dish Plates + Jhon's Wok China Express Emblem -->
+      <footer class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-lg pt-gutter-sm pb-gutter-md">
+
+        <!-- Bottom-Left Combo Plate -->
+        <div class="md:col-span-4 flex justify-center md:justify-start">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDydXuyBaRlzgbpXiI_Q_Ofd3Lqd6oNRFtA9WUg8z14ohcmvHL2PfCFr9bFrsCpnw_2_e3s-ClsYv6rMEQCMogdB-TcAn9E1gDiDDaXZTu3b5y9VPUmLz_LvQlsBnxNB47wLH93ufDjHiUkOqioJifbewedX5FkqLw6k6duJ6XorG3s-jRF56vZeZStZ6PDiHVHB3I1ez4d3EozFCW54lDU4gfDgacaEPLAUhahT6NjfDFM-w_O8P19faX60i2OGnbaA" alt="Combo familiar con arroz frito, chop suey, rollito primavera y pollo a la naranja" class="w-48 h-48 lg:w-56 lg:h-56 rounded-full object-cover border-4 border-signboard-gold shadow-xl" data-stitch-original-src="358ee9074af4814b===../../images/dish_combo_familiar_left.jpg">
+        </div>
+
+        <!-- Center Brand Logo Emblem -->
+        <div class="md:col-span-4 flex flex-col items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsQrb5L_enm_8cHdLR75iwnU05ZvS3pK_Gl3QachMN9eblkA8pVzc42eyi0zksGW-RJIVmpqLD1tDVixSN9mh4O1RjFklX5tOuoPZM6vbwFl9XeMuK3R7fpygdO_I-lWFb0QpVXVbQ-wALXcdqQ6b79Yf3Z-cp2O_FRZBO7SlvcbO2dIUtrEoVzTy0FX_vpRRnkfJswAk1scrRT8pL8Xhuw36ZCC2dzrWkOKR7cpnCFtznztMtGFi8_Cve" alt="Jhon&#39;s Wok - China Express" class="w-48 md:w-56 h-auto object-contain" data-stitch-original-src="d538994a113cce20===../../uploads/logo-ef478e.png">
+        </div>
+
+        <!-- Bottom-Right Combo Plate -->
+        <div class="md:col-span-4 flex justify-center md:justify-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDD48BRbJ93XcZYlTRlz6E21QFNDtuuknyuaX7I1-RQeh-oVkBfEOzajOQL5UT0vM2FDzU-nppop8jbXV7c7zqBXhvm6vK_dhKvqiJtPwS13tTx06UtClZDZtXpCRuZ5Yrc6sV25diWv5ofH2T_q_ACN4RYc9UAuinIb2dG0CUS2dxa10yZeqClG1LDSakjnXsYgh9_mNhUUotB_B0CmQlhIfd3-fUCMb5RHO54nqulecen5rZX3TtO9QyFTDulICC8oRiwMA" alt="Combo con chow mein, arroz frito, rollito primavera y pollo glaseado" class="w-48 h-48 lg:w-56 lg:h-56 rounded-full object-cover border-4 border-signboard-gold shadow-xl" data-stitch-original-src="3df643b8f81a049b===../../images/dish_combo_chow_mein_right.jpg">
+        </div>
+
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const sections = document.querySelectorAll('.menu-section');
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          buttons.forEach((b) => {
+            b.classList.remove('bg-ink-black', 'border-signboard-gold');
+            b.classList.add('bg-brand-red-dark', 'border-crisp-white/60');
+          });
+          btn.classList.remove('bg-brand-red-dark', 'border-crisp-white/60');
+          btn.classList.add('bg-ink-black', 'border-signboard-gold');
+
+          sections.forEach((sec) => {
+            const cat = sec.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              sec.classList.remove('hidden');
+            } else {
+              sec.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
